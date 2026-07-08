@@ -1,0 +1,71 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: rgb(49, 172, 248);
+    display: flex;
+    justify-content: center;
+    margin-top: 130px;
+}
+.container{
+    background-color: white;
+    width: 25%;
+    height: 555px;
+    border-radius: 22px;
+}
+.container section header{
+    padding-top: 35px;
+}
+.container section header h1{
+    font-size: 25px;
+    color: rgb(33, 145, 215);
+}
+.container section header h2{
+    font-size: 30px;
+    color: rgb(121, 121, 121);
+}
+h1 , h2{
+    display: inline-block;
+}
+input{
+    display: block;
+    margin: 20px auto;
+}   
+.container section main input{
+    border: none;
+    width: 80%;
+    padding: 15px 5px;
+    border-bottom: 1px solid rgb(79, 173, 231) ;
+}
+.container section main input:focus{
+    outline: none;
+    border-bottom: 2px solid rgb(79, 173, 231) ;
+}
+.container section main button{
+    border: none;
+    border-radius: 1px;
+    font-size: 20px;
+    font-weight: bold;
+    width: 83%;
+    padding: 14px 5px;
+    color: whitesmoke;
+    background-color: rgb(54, 161, 228);
+    opacity: 0.8;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+.container section main button:hover{
+    opacity: 1;
+    transition: 0.3s;
+}
+.container section footer{
+    margin-top: 20px;
+}
+.container section footer a{
+    display: block;
+    margin: 15px 5px;
+    text-decoration: none;
+    color: gray;
+}
+.container section footer a:nth-child(even){
+    color:rgb(40, 148, 215) ;
+}
